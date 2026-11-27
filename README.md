@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hey, I'm Thomas aka Yebs 👋
 
-<!--
-**YebsYaps/YebsYaps** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a developer interested in web development and Java development, particularly plugin development.
 
-Here are some ideas to get you started:
+I enjoy building things, solving problems and learning new technologies through hands-on projects.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Languages & Technologies
+- HTML
+- CSS / SCSS
+- Java
+- Git & GitHub
+
+### What I build
+- 🌐 Responsive websites
+- ☕ Java plugins
+- 💻 Personal and experimental projects
+
+### Currently working on
+- Improving my frontend development skills
+- Developing Java plugins
+- Exploring new technologies
+- Building and documenting projects
+
+I'm always looking to learn, improve and take on new challenges.
